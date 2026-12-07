@@ -7,6 +7,10 @@ Bunker 17 is a seven-day, single-player shelter-management game built with Unity
 - `Sources/` — complete editable Unity project
 - `Builds/Windows/Bunker17-Windows-x64.zip` — ready-to-play Windows x86-64 build
 
+## Game Design Document
+
+[Download the Game Design Document (PDF)](docs/Bunker17.pdf)
+
 ## Open the project
 
 1. Install Unity `6000.6.12f1` through Unity Hub.

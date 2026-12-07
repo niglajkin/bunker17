@@ -1,0 +1,51 @@
+# Unity-generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+
+# Generated player builds inside the Unity project
+/Sources/Build/
+/Sources/Builds/
+
+# Keep only the distributable Windows archive at repository level
+/Builds/*
+!/Builds/Windows/
+/Builds/Windows/*
+!/Builds/Windows/Bunker17-Windows-x64.zip
+
+# IDE-generated files
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.opendb
+*.VC.db
+
+# Unity and operating-system artifacts
+*.pdb
+*.mdb
+*.tmp
+*.bak
+*.swp
+*.orig
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+sysinfo.txt
+crashlytics-build.properties
+.DS_Store
+Thumbs.db
+
+# Local tooling/output
+/tmp/

@@ -1,0 +1,8 @@
+* text=auto
+*.cs text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.zip binary -diff -merge
+*.png binary
+*.wav binary
+*.ttf binary

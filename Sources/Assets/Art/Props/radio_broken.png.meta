@@ -1,0 +1,1094 @@
+fileFormatVersion: 2
+guid: 5718a4db58fbb416493557861e6fdb1f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4404448617063481828
+    second: radio_broken_0
+  - first:
+      213: 7929230367189362550
+    second: radio_broken_1
+  - first:
+      213: -7367863478587630853
+    second: radio_broken_2
+  - first:
+      213: 410413073517976426
+    second: radio_broken_3
+  - first:
+      213: 6803564217005118359
+    second: radio_broken_4
+  - first:
+      213: -3001554396487409825
+    second: radio_broken_5
+  - first:
+      213: -8752011262112856007
+    second: radio_broken_6
+  - first:
+      213: 5848572094997705698
+    second: radio_broken_7
+  - first:
+      213: 1905696085577507322
+    second: radio_broken_8
+  - first:
+      213: -3182789048470212275
+    second: radio_broken_9
+  - first:
+      213: 6465546995861340485
+    second: radio_broken_10
+  - first:
+      213: -5638233160892278021
+    second: radio_broken_11
+  - first:
+      213: -5054219853184185759
+    second: radio_broken_12
+  - first:
+      213: 6409138012004449850
+    second: radio_broken_13
+  - first:
+      213: 7683642456475987964
+    second: radio_broken_14
+  - first:
+      213: -1437176275436095643
+    second: radio_broken_15
+  - first:
+      213: -5392318834302322952
+    second: radio_broken_16
+  - first:
+      213: 4208533724421814538
+    second: radio_broken_17
+  - first:
+      213: 8147116104964343302
+    second: radio_broken_18
+  - first:
+      213: 7539018815866629799
+    second: radio_broken_19
+  - first:
+      213: -377595008728542540
+    second: radio_broken_20
+  - first:
+      213: 7873735163269737906
+    second: radio_broken_21
+  - first:
+      213: -8607858306420071519
+    second: radio_broken_22
+  - first:
+      213: -6855767520386857503
+    second: radio_broken_23
+  - first:
+      213: -3778092637735642698
+    second: radio_broken_24
+  - first:
+      213: -2105547633835738721
+    second: radio_broken_25
+  - first:
+      213: 6177375473142987032
+    second: radio_broken_26
+  - first:
+      213: -2622785467408499414
+    second: radio_broken_27
+  - first:
+      213: 7593839701702215299
+    second: radio_broken_28
+  - first:
+      213: 3465710005896549026
+    second: radio_broken_29
+  - first:
+      213: 612342686893475486
+    second: radio_broken_30
+  - first:
+      213: 44102022686794225
+    second: radio_broken_31
+  - first:
+      213: 8588501760538567921
+    second: radio_broken_32
+  - first:
+      213: 5070398019795770451
+    second: radio_broken_33
+  - first:
+      213: 2782539861514160988
+    second: radio_broken_34
+  - first:
+      213: 7659560079366142536
+    second: radio_broken_35
+  - first:
+      213: 239152100166475502
+    second: radio_broken_36
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: radio_broken_0
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 838
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e187837eaebf1d30800000000000000
+      internalID: 4404448617063481828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: radio_broken_1
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 876
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 677ef8212094a0e60800000000000000
+      internalID: 7929230367189362550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: radio_broken_2
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 844
+        width: 50
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfad53de33710c990800000000000000
+      internalID: -7367863478587630853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: radio_broken_3
+      rect:
+        serializedVersion: 2
+        x: 1213
+        y: 872
+        width: 54
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6b1732148412b500800000000000000
+      internalID: 410413073517976426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: radio_broken_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1757
+        height: 867
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7931629cb9d1b6e50800000000000000
+      internalID: 6803564217005118359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: radio_broken_5
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 857
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5f1b57ed265856d0800000000000000
+      internalID: -3001554396487409825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: radio_broken_6
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 858
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9388b83902c9a8680800000000000000
+      internalID: -8752011262112856007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: radio_broken_7
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 856
+        width: 34
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e3b995555d4a2150800000000000000
+      internalID: 5848572094997705698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: radio_broken_8
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 844
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af123b63e74627a10800000000000000
+      internalID: 1905696085577507322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: radio_broken_9
+      rect:
+        serializedVersion: 2
+        x: 1191
+        y: 844
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d41fdea393674d3d0800000000000000
+      internalID: -3182789048470212275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: radio_broken_10
+      rect:
+        serializedVersion: 2
+        x: 1209
+        y: 856
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 541c8ee9cbc3ab950800000000000000
+      internalID: 6465546995861340485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: radio_broken_11
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 852
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfa103410d8f0c1b0800000000000000
+      internalID: -5638233160892278021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: radio_broken_12
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 836
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16aca3a62ddcbd9b0800000000000000
+      internalID: -5054219853184185759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: radio_broken_13
+      rect:
+        serializedVersion: 2
+        x: 1193
+        y: 824
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3e7af99015d1f850800000000000000
+      internalID: 6409138012004449850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: radio_broken_14
+      rect:
+        serializedVersion: 2
+        x: 1169
+        y: 821
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cff6c5fba18c1aa60800000000000000
+      internalID: 7683642456475987964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: radio_broken_15
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 396
+        width: 29
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 567330fbacf1e0ce0800000000000000
+      internalID: -1437176275436095643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: radio_broken_16
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 378
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f6f2c50792aa25b0800000000000000
+      internalID: -5392318834302322952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: radio_broken_17
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 372
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a09f965ef17b76a30800000000000000
+      internalID: 4208533724421814538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: radio_broken_18
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 299
+        width: 28
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6068344aeee501170800000000000000
+      internalID: 8147116104964343302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: radio_broken_19
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 315
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ae67ba6ba9ff9860800000000000000
+      internalID: 7539018815866629799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: radio_broken_20
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 247
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b256c3175382caf0800000000000000
+      internalID: -377595008728542540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: radio_broken_21
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 233
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bde1360a60254d60800000000000000
+      internalID: 7873735163269737906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: radio_broken_22
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 209
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a3afe80a7eba8880800000000000000
+      internalID: -8607858306420071519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: radio_broken_23
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 167
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e54eac73cb6bd0a0800000000000000
+      internalID: -6855767520386857503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: radio_broken_24
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 178
+        width: 29
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b99f3f53c4819bc0800000000000000
+      internalID: -3778092637735642698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: radio_broken_25
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 124
+        width: 18
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f997e8b259797c2e0800000000000000
+      internalID: -2105547633835738721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: radio_broken_26
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 110
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 819f5e083427ab550800000000000000
+      internalID: 6177375473142987032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: radio_broken_27
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 102
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2d3f05738ef99bd0800000000000000
+      internalID: -2622785467408499414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: radio_broken_28
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 114
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 386083d89fcb26960800000000000000
+      internalID: 7593839701702215299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: radio_broken_29
+      rect:
+        serializedVersion: 2
+        x: 1705
+        y: 100
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a21bf363eca81030800000000000000
+      internalID: 3465710005896549026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: radio_broken_30
+      rect:
+        serializedVersion: 2
+        x: 1711
+        y: 92
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e96081ded6a7f7800800000000000000
+      internalID: 612342686893475486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: radio_broken_31
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 71
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f16f145e8eac9000800000000000000
+      internalID: 44102022686794225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: radio_broken_32
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 69
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f4e7bde8dc703770800000000000000
+      internalID: 8588501760538567921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: radio_broken_33
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 67
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35c55c7822cad5640800000000000000
+      internalID: 5070398019795770451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: radio_broken_34
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 47
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5b8ae2f2419d9620800000000000000
+      internalID: 2782539861514160988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: radio_broken_35
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 45
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84ab1626f493c4a60800000000000000
+      internalID: 7659560079366142536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: radio_broken_36
+      rect:
+        serializedVersion: 2
+        x: 1401
+        y: 15
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eee16b96193a15300800000000000000
+      internalID: 239152100166475502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      radio_broken_0: 4404448617063481828
+      radio_broken_1: 7929230367189362550
+      radio_broken_10: 6465546995861340485
+      radio_broken_11: -5638233160892278021
+      radio_broken_12: -5054219853184185759
+      radio_broken_13: 6409138012004449850
+      radio_broken_14: 7683642456475987964
+      radio_broken_15: -1437176275436095643
+      radio_broken_16: -5392318834302322952
+      radio_broken_17: 4208533724421814538
+      radio_broken_18: 8147116104964343302
+      radio_broken_19: 7539018815866629799
+      radio_broken_2: -7367863478587630853
+      radio_broken_20: -377595008728542540
+      radio_broken_21: 7873735163269737906
+      radio_broken_22: -8607858306420071519
+      radio_broken_23: -6855767520386857503
+      radio_broken_24: -3778092637735642698
+      radio_broken_25: -2105547633835738721
+      radio_broken_26: 6177375473142987032
+      radio_broken_27: -2622785467408499414
+      radio_broken_28: 7593839701702215299
+      radio_broken_29: 3465710005896549026
+      radio_broken_3: 410413073517976426
+      radio_broken_30: 612342686893475486
+      radio_broken_31: 44102022686794225
+      radio_broken_32: 8588501760538567921
+      radio_broken_33: 5070398019795770451
+      radio_broken_34: 2782539861514160988
+      radio_broken_35: 7659560079366142536
+      radio_broken_36: 239152100166475502
+      radio_broken_4: 6803564217005118359
+      radio_broken_5: -3001554396487409825
+      radio_broken_6: -8752011262112856007
+      radio_broken_7: 5848572094997705698
+      radio_broken_8: 1905696085577507322
+      radio_broken_9: -3182789048470212275
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

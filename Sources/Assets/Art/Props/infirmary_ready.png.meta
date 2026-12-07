@@ -1,0 +1,2134 @@
+fileFormatVersion: 2
+guid: b1c8f4925592f498c9006c091da7744b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6238500854702158413
+    second: infirmary_ready_0
+  - first:
+      213: 7170135116630230901
+    second: infirmary_ready_1
+  - first:
+      213: -6637324417061064907
+    second: infirmary_ready_2
+  - first:
+      213: 5085666645579348437
+    second: infirmary_ready_3
+  - first:
+      213: -7132707751561218356
+    second: infirmary_ready_4
+  - first:
+      213: 6239311120184005093
+    second: infirmary_ready_5
+  - first:
+      213: 5990616290943374217
+    second: infirmary_ready_6
+  - first:
+      213: 520774646639512055
+    second: infirmary_ready_7
+  - first:
+      213: 140181065790242672
+    second: infirmary_ready_8
+  - first:
+      213: -5392139560508508206
+    second: infirmary_ready_9
+  - first:
+      213: 2708951136138793706
+    second: infirmary_ready_10
+  - first:
+      213: 4354830734369056234
+    second: infirmary_ready_11
+  - first:
+      213: -3421234165287027367
+    second: infirmary_ready_12
+  - first:
+      213: 5586310466458014253
+    second: infirmary_ready_13
+  - first:
+      213: -7339406594450904778
+    second: infirmary_ready_14
+  - first:
+      213: 2363024901261512802
+    second: infirmary_ready_15
+  - first:
+      213: 149619080232359925
+    second: infirmary_ready_16
+  - first:
+      213: 3299229995762525243
+    second: infirmary_ready_17
+  - first:
+      213: 3041021630336444680
+    second: infirmary_ready_18
+  - first:
+      213: 4112218138516615075
+    second: infirmary_ready_19
+  - first:
+      213: -1687850939909419324
+    second: infirmary_ready_20
+  - first:
+      213: -4767803514892987265
+    second: infirmary_ready_21
+  - first:
+      213: -1310329345018979843
+    second: infirmary_ready_22
+  - first:
+      213: 7252128880194354207
+    second: infirmary_ready_23
+  - first:
+      213: 7641203760172022132
+    second: infirmary_ready_24
+  - first:
+      213: -7410170372300510562
+    second: infirmary_ready_25
+  - first:
+      213: 6127038607383571626
+    second: infirmary_ready_26
+  - first:
+      213: -4250684419076901122
+    second: infirmary_ready_27
+  - first:
+      213: -4096884427260145924
+    second: infirmary_ready_28
+  - first:
+      213: -3178253836205291514
+    second: infirmary_ready_29
+  - first:
+      213: 1485168187689077294
+    second: infirmary_ready_30
+  - first:
+      213: 9047272043589026889
+    second: infirmary_ready_31
+  - first:
+      213: -4536063818866086333
+    second: infirmary_ready_32
+  - first:
+      213: -7232237154947914103
+    second: infirmary_ready_33
+  - first:
+      213: -1464281804885320817
+    second: infirmary_ready_34
+  - first:
+      213: 7056552977435501250
+    second: infirmary_ready_35
+  - first:
+      213: -964885647044666492
+    second: infirmary_ready_36
+  - first:
+      213: 3635741101388041277
+    second: infirmary_ready_37
+  - first:
+      213: -5629013249286298827
+    second: infirmary_ready_38
+  - first:
+      213: -1255141163753899933
+    second: infirmary_ready_39
+  - first:
+      213: -72801115390879900
+    second: infirmary_ready_40
+  - first:
+      213: -1568311430559771079
+    second: infirmary_ready_41
+  - first:
+      213: -7382314425485316118
+    second: infirmary_ready_42
+  - first:
+      213: -7613858863771017757
+    second: infirmary_ready_43
+  - first:
+      213: -4807116705724892906
+    second: infirmary_ready_44
+  - first:
+      213: 6142806838035109681
+    second: infirmary_ready_45
+  - first:
+      213: -4219705954823709351
+    second: infirmary_ready_46
+  - first:
+      213: -8768799465581826338
+    second: infirmary_ready_47
+  - first:
+      213: 4625351742332845228
+    second: infirmary_ready_48
+  - first:
+      213: -4429115020889611981
+    second: infirmary_ready_49
+  - first:
+      213: -7563735262847762626
+    second: infirmary_ready_50
+  - first:
+      213: 1374049328414560696
+    second: infirmary_ready_51
+  - first:
+      213: -6675961567454517787
+    second: infirmary_ready_52
+  - first:
+      213: -6090772149306818208
+    second: infirmary_ready_53
+  - first:
+      213: -4854632241054251155
+    second: infirmary_ready_54
+  - first:
+      213: 3596444766622239955
+    second: infirmary_ready_55
+  - first:
+      213: 6316972339052196620
+    second: infirmary_ready_56
+  - first:
+      213: -415870420887018009
+    second: infirmary_ready_57
+  - first:
+      213: -7239330417595840768
+    second: infirmary_ready_58
+  - first:
+      213: 7093582566315792887
+    second: infirmary_ready_59
+  - first:
+      213: -8476309481864270660
+    second: infirmary_ready_60
+  - first:
+      213: 47625682136023734
+    second: infirmary_ready_61
+  - first:
+      213: -881975688087001285
+    second: infirmary_ready_62
+  - first:
+      213: 186331062991898089
+    second: infirmary_ready_63
+  - first:
+      213: -3448108176655553882
+    second: infirmary_ready_64
+  - first:
+      213: 5900288883067959127
+    second: infirmary_ready_65
+  - first:
+      213: -8645883690215780732
+    second: infirmary_ready_66
+  - first:
+      213: 2295980524567984632
+    second: infirmary_ready_67
+  - first:
+      213: 2585086637003812306
+    second: infirmary_ready_68
+  - first:
+      213: -8220055368368384772
+    second: infirmary_ready_69
+  - first:
+      213: -3763945449191202028
+    second: infirmary_ready_70
+  - first:
+      213: -6934186403088582023
+    second: infirmary_ready_71
+  - first:
+      213: -3102905945289990888
+    second: infirmary_ready_72
+  - first:
+      213: -1828725963780823689
+    second: infirmary_ready_73
+  - first:
+      213: -5747228034553978116
+    second: infirmary_ready_74
+  - first:
+      213: -1745965213864111548
+    second: infirmary_ready_75
+  - first:
+      213: 1901016083005741412
+    second: infirmary_ready_76
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: infirmary_ready_0
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 653
+        width: 11
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d423e7f697b939650800000000000000
+      internalID: 6238500854702158413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_1
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 659
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5778c4a46ef618360800000000000000
+      internalID: 7170135116630230901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_2
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 659
+        width: 54
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53f6c06db9c73e3a0800000000000000
+      internalID: -6637324417061064907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_3
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 45
+        width: 297
+        height: 639
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d93fcf7edae39640800000000000000
+      internalID: 5085666645579348437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_4
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 534
+        width: 138
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc6b4853718830d90800000000000000
+      internalID: -7132707751561218356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_5
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 466
+        width: 298
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e156b1186c769650800000000000000
+      internalID: 6239311120184005093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_6
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 476
+        width: 144
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9831957e6c1f22350800000000000000
+      internalID: 5990616290943374217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_7
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 586
+        width: 92
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f94afc28c92a3700800000000000000
+      internalID: 520774646639512055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_8
+      rect:
+        serializedVersion: 2
+        x: 1345
+        y: 15
+        width: 776
+        height: 687
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07fb9a6cfe502f100800000000000000
+      internalID: 140181065790242672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_9
+      rect:
+        serializedVersion: 2
+        x: 1486
+        y: 677
+        width: 40
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d73f8473a54b25b0800000000000000
+      internalID: -5392139560508508206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_10
+      rect:
+        serializedVersion: 2
+        x: 2053
+        y: 568
+        width: 56
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae29177a4b0289520800000000000000
+      internalID: 2708951136138793706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_11
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 608
+        width: 74
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae56503ea777f6c30800000000000000
+      internalID: 4354830734369056234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_12
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 612
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95df2a437a55580d0800000000000000
+      internalID: -3421234165287027367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_13
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 614
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d22d64e85cf868d40800000000000000
+      internalID: 5586310466458014253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_14
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 572
+        width: 57
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63928939690352a90800000000000000
+      internalID: -7339406594450904778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 393
+        width: 156
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 260581bb0a62bc020800000000000000
+      internalID: 2363024901261512802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_16
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 449
+        width: 53
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f7ded0c2cd831200800000000000000
+      internalID: 149619080232359925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_17
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 17
+        width: 881
+        height: 464
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b342db9733839cd20800000000000000
+      internalID: 3299229995762525243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_18
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 530
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 809ab7e8f01e33a20800000000000000
+      internalID: 3041021630336444680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_19
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 493
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3af63390c98811930800000000000000
+      internalID: 4112218138516615075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_20
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 484
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cec3e4438c8398e0800000000000000
+      internalID: -1687850939909419324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_21
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 503
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f74d1ffc6fb55ddb0800000000000000
+      internalID: -4767803514892987265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_22
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 537
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df99f533766c0dde0800000000000000
+      internalID: -1310329345018979843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_23
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 481
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1cf5590bccb4a460800000000000000
+      internalID: 7252128880194354207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_24
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 498
+        width: 34
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 479be65c5520b0a60800000000000000
+      internalID: 7641203760172022132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_25
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 496
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9a67e1ae49c92990800000000000000
+      internalID: -7410170372300510562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_26
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 483
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaca336a62d970550800000000000000
+      internalID: 6127038607383571626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_27
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 516
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef632acba098205c0800000000000000
+      internalID: -4250684419076901122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_28
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 484
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfe4453d151f427c0800000000000000
+      internalID: -4096884427260145924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_29
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 530
+        width: 24
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60806fe99f294e3d0800000000000000
+      internalID: -3178253836205291514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_30
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 502
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2a0be219906c9410800000000000000
+      internalID: 1485168187689077294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_31
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 488
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94442783dfd5e8d70800000000000000
+      internalID: 9047272043589026889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_32
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 514
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34e2cf56df9ac01c0800000000000000
+      internalID: -4536063818866086333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_33
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 498
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 986a2f720aee1ab90800000000000000
+      internalID: -7232237154947914103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_34
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 512
+        width: 28
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8b1eb0e473ddabe0800000000000000
+      internalID: -1464281804885320817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_35
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 461
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c2a4c6bb89ede160800000000000000
+      internalID: 7056552977435501250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_36
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 531
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48b970fbd990c92f0800000000000000
+      internalID: -964885647044666492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_37
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 482
+        width: 39
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3c858bc44fb47230800000000000000
+      internalID: 3635741101388041277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_38
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 456
+        width: 17
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 533a258064ab1e1b0800000000000000
+      internalID: -5629013249286298827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_39
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 498
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3687a77f2c7d49ee0800000000000000
+      internalID: -1255141163753899933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_40
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 550
+        width: 48
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 467dfd175cb5dfef0800000000000000
+      internalID: -72801115390879900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_41
+      rect:
+        serializedVersion: 2
+        x: 1142
+        y: 546
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 936dc4c201d3c3ae0800000000000000
+      internalID: -1568311430559771079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_42
+      rect:
+        serializedVersion: 2
+        x: 1142
+        y: 530
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aefa4b8a420cc8990800000000000000
+      internalID: -7382314425485316118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_43
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 495
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ed18fe04b3265690800000000000000
+      internalID: -7613858863771017757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_44
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 468
+        width: 24
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 619fb6943d0b94db0800000000000000
+      internalID: -4807116705724892906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_45
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 498
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1375ce0f542af3550800000000000000
+      internalID: 6142806838035109681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_46
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 498
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95dd1228ac79075c0800000000000000
+      internalID: -4219705954823709351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_47
+      rect:
+        serializedVersion: 2
+        x: 1223
+        y: 518
+        width: 49
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ede2c5b5857fe4680800000000000000
+      internalID: -8768799465581826338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_48
+      rect:
+        serializedVersion: 2
+        x: 2033
+        y: 409
+        width: 36
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cacbbfa47ec803040800000000000000
+      internalID: 4625351742332845228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_49
+      rect:
+        serializedVersion: 2
+        x: 2035
+        y: 482
+        width: 39
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 331278eda5f9882c0800000000000000
+      internalID: -4429115020889611981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_50
+      rect:
+        serializedVersion: 2
+        x: 2067
+        y: 496
+        width: 64
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3ffcd25ad6380790800000000000000
+      internalID: -7563735262847762626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_51
+      rect:
+        serializedVersion: 2
+        x: 2067
+        y: 401
+        width: 48
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b1930c859a911310800000000000000
+      internalID: 1374049328414560696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_52
+      rect:
+        serializedVersion: 2
+        x: 2089
+        y: 549
+        width: 20
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e5a6bd33583a53a0800000000000000
+      internalID: -6675961567454517787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_53
+      rect:
+        serializedVersion: 2
+        x: 2043
+        y: 361
+        width: 34
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06189b0200b397ba0800000000000000
+      internalID: -6090772149306818208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_54
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 313
+        width: 31
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d678dcc92b1e0acb0800000000000000
+      internalID: -4854632241054251155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_55
+      rect:
+        serializedVersion: 2
+        x: 2071
+        y: 235
+        width: 82
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dcc4d0e57329e130800000000000000
+      internalID: 3596444766622239955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_56
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 264
+        width: 12
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c03bc25afd46aa750800000000000000
+      internalID: 6316972339052196620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_57
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 242
+        width: 29
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e5ef6a3e088a3af0800000000000000
+      internalID: -415870420887018009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_58
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 285
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 007058f375bb88b90800000000000000
+      internalID: -7239330417595840768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_59
+      rect:
+        serializedVersion: 2
+        x: 1965
+        y: 281
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f9182ab2c7717260800000000000000
+      internalID: 7093582566315792887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_60
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 206
+        width: 54
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbc64378f691e5a80800000000000000
+      internalID: -8476309481864270660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_61
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 134
+        width: 30
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b247e93e4339a000800000000000000
+      internalID: 47625682136023734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_62
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 95
+        width: 33
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b372b0bd8c792c3f0800000000000000
+      internalID: -881975688087001285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_63
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 117
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e5c0445d1bf59200800000000000000
+      internalID: 186331062991898089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_64
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 87
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aa6357d1ebd520d0800000000000000
+      internalID: -3448108176655553882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_65
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 57
+        width: 54
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 757b3736a7902e150800000000000000
+      internalID: 5900288883067959127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_66
+      rect:
+        serializedVersion: 2
+        x: 2075
+        y: 87
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48e48537796a30880800000000000000
+      internalID: -8645883690215780732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_67
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 39
+        width: 52
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f9f61a5f16fcdf10800000000000000
+      internalID: 2295980524567984632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_68
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 19
+        width: 37
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dda838999210e320800000000000000
+      internalID: 2585086637003812306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_69
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 41
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf41c56b13f7ced80800000000000000
+      internalID: -8220055368368384772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_70
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 31
+        width: 25
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 413a2036e87c3cbc0800000000000000
+      internalID: -3763945449191202028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_71
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 41
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97abf8d8432d4cf90800000000000000
+      internalID: -6934186403088582023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_72
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 43
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81dda8f8b7340f4d0800000000000000
+      internalID: -3102905945289990888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_73
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 41
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7756f49cc6f0f96e0800000000000000
+      internalID: -1828725963780823689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_74
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 15
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf26e3d7d8ebd30b0800000000000000
+      internalID: -5747228034553978116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_75
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 15
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 442d07573e515c7e0800000000000000
+      internalID: -1745965213864111548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: infirmary_ready_76
+      rect:
+        serializedVersion: 2
+        x: 1681
+        y: 17
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4699cd33e04c16a10800000000000000
+      internalID: 1901016083005741412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      infirmary_ready_0: 6238500854702158413
+      infirmary_ready_1: 7170135116630230901
+      infirmary_ready_10: 2708951136138793706
+      infirmary_ready_11: 4354830734369056234
+      infirmary_ready_12: -3421234165287027367
+      infirmary_ready_13: 5586310466458014253
+      infirmary_ready_14: -7339406594450904778
+      infirmary_ready_15: 2363024901261512802
+      infirmary_ready_16: 149619080232359925
+      infirmary_ready_17: 3299229995762525243
+      infirmary_ready_18: 3041021630336444680
+      infirmary_ready_19: 4112218138516615075
+      infirmary_ready_2: -6637324417061064907
+      infirmary_ready_20: -1687850939909419324
+      infirmary_ready_21: -4767803514892987265
+      infirmary_ready_22: -1310329345018979843
+      infirmary_ready_23: 7252128880194354207
+      infirmary_ready_24: 7641203760172022132
+      infirmary_ready_25: -7410170372300510562
+      infirmary_ready_26: 6127038607383571626
+      infirmary_ready_27: -4250684419076901122
+      infirmary_ready_28: -4096884427260145924
+      infirmary_ready_29: -3178253836205291514
+      infirmary_ready_3: 5085666645579348437
+      infirmary_ready_30: 1485168187689077294
+      infirmary_ready_31: 9047272043589026889
+      infirmary_ready_32: -4536063818866086333
+      infirmary_ready_33: -7232237154947914103
+      infirmary_ready_34: -1464281804885320817
+      infirmary_ready_35: 7056552977435501250
+      infirmary_ready_36: -964885647044666492
+      infirmary_ready_37: 3635741101388041277
+      infirmary_ready_38: -5629013249286298827
+      infirmary_ready_39: -1255141163753899933
+      infirmary_ready_4: -7132707751561218356
+      infirmary_ready_40: -72801115390879900
+      infirmary_ready_41: -1568311430559771079
+      infirmary_ready_42: -7382314425485316118
+      infirmary_ready_43: -7613858863771017757
+      infirmary_ready_44: -4807116705724892906
+      infirmary_ready_45: 6142806838035109681
+      infirmary_ready_46: -4219705954823709351
+      infirmary_ready_47: -8768799465581826338
+      infirmary_ready_48: 4625351742332845228
+      infirmary_ready_49: -4429115020889611981
+      infirmary_ready_5: 6239311120184005093
+      infirmary_ready_50: -7563735262847762626
+      infirmary_ready_51: 1374049328414560696
+      infirmary_ready_52: -6675961567454517787
+      infirmary_ready_53: -6090772149306818208
+      infirmary_ready_54: -4854632241054251155
+      infirmary_ready_55: 3596444766622239955
+      infirmary_ready_56: 6316972339052196620
+      infirmary_ready_57: -415870420887018009
+      infirmary_ready_58: -7239330417595840768
+      infirmary_ready_59: 7093582566315792887
+      infirmary_ready_6: 5990616290943374217
+      infirmary_ready_60: -8476309481864270660
+      infirmary_ready_61: 47625682136023734
+      infirmary_ready_62: -881975688087001285
+      infirmary_ready_63: 186331062991898089
+      infirmary_ready_64: -3448108176655553882
+      infirmary_ready_65: 5900288883067959127
+      infirmary_ready_66: -8645883690215780732
+      infirmary_ready_67: 2295980524567984632
+      infirmary_ready_68: 2585086637003812306
+      infirmary_ready_69: -8220055368368384772
+      infirmary_ready_7: 520774646639512055
+      infirmary_ready_70: -3763945449191202028
+      infirmary_ready_71: -6934186403088582023
+      infirmary_ready_72: -3102905945289990888
+      infirmary_ready_73: -1828725963780823689
+      infirmary_ready_74: -5747228034553978116
+      infirmary_ready_75: -1745965213864111548
+      infirmary_ready_76: 1901016083005741412
+      infirmary_ready_8: 140181065790242672
+      infirmary_ready_9: -5392139560508508206
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

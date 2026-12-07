@@ -1,0 +1,730 @@
+fileFormatVersion: 2
+guid: c6eec8b93a2ea47c8a50c5872d51dd6c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8604184097414083448
+    second: radio_working_0
+  - first:
+      213: 5472210700674624969
+    second: radio_working_1
+  - first:
+      213: -2855617167909319448
+    second: radio_working_2
+  - first:
+      213: -7199218689503113160
+    second: radio_working_3
+  - first:
+      213: -7282963733627031867
+    second: radio_working_4
+  - first:
+      213: -8393255417811758773
+    second: radio_working_5
+  - first:
+      213: 2467846384483939381
+    second: radio_working_6
+  - first:
+      213: -5768858746669138095
+    second: radio_working_7
+  - first:
+      213: 3818924562606323487
+    second: radio_working_8
+  - first:
+      213: -6802771592210239242
+    second: radio_working_9
+  - first:
+      213: -2740560486775007440
+    second: radio_working_10
+  - first:
+      213: 8881800871798997957
+    second: radio_working_11
+  - first:
+      213: -1104816861139013687
+    second: radio_working_12
+  - first:
+      213: -6318386748934332976
+    second: radio_working_13
+  - first:
+      213: -2460015013772813203
+    second: radio_working_14
+  - first:
+      213: 3029652700455042072
+    second: radio_working_15
+  - first:
+      213: -8043402257699976727
+    second: radio_working_16
+  - first:
+      213: 4975116871127226634
+    second: radio_working_17
+  - first:
+      213: 7200462061793662933
+    second: radio_working_18
+  - first:
+      213: -4611979551360064964
+    second: radio_working_19
+  - first:
+      213: 4969099645643676880
+    second: radio_working_20
+  - first:
+      213: 6005361834947696758
+    second: radio_working_21
+  - first:
+      213: 4683741490051037445
+    second: radio_working_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: radio_working_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 13
+        width: 1761
+        height: 854
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88c819b762cc79880800000000000000
+      internalID: -8604184097414083448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: radio_working_1
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 826
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cd6dc5a3a231fb40800000000000000
+      internalID: 5472210700674624969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: radio_working_2
+      rect:
+        serializedVersion: 2
+        x: 1498
+        y: 827
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ec0244c05fce58d0800000000000000
+      internalID: -2855617167909319448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: radio_working_3
+      rect:
+        serializedVersion: 2
+        x: 1605
+        y: 709
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83050d7bebc371c90800000000000000
+      internalID: -7199218689503113160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: radio_working_4
+      rect:
+        serializedVersion: 2
+        x: 1625
+        y: 660
+        width: 80
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ceab113217bdea90800000000000000
+      internalID: -7282963733627031867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: radio_working_5
+      rect:
+        serializedVersion: 2
+        x: 1611
+        y: 692
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b411538baaa258b80800000000000000
+      internalID: -8393255417811758773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: radio_working_6
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 604
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 534b563263d8f3220800000000000000
+      internalID: 2467846384483939381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: radio_working_7
+      rect:
+        serializedVersion: 2
+        x: 1641
+        y: 561
+        width: 57
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15f716dd885e0ffa0800000000000000
+      internalID: -5768858746669138095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: radio_working_8
+      rect:
+        serializedVersion: 2
+        x: 1677
+        y: 588
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f17f92af7ab8ff430800000000000000
+      internalID: 3818924562606323487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: radio_working_9
+      rect:
+        serializedVersion: 2
+        x: 1715
+        y: 531
+        width: 22
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f0b03e8743b791a0800000000000000
+      internalID: -6802771592210239242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: radio_working_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 385
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 037dd44e1c297f9d0800000000000000
+      internalID: -2740560486775007440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: radio_working_11
+      rect:
+        serializedVersion: 2
+        x: 1717
+        y: 330
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c38559c5de724b70800000000000000
+      internalID: 8881800871798997957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: radio_working_12
+      rect:
+        serializedVersion: 2
+        x: 1723
+        y: 313
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cf62f91be6eaa0f0800000000000000
+      internalID: -1104816861139013687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: radio_working_13
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 303
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dddb346ab49058a0800000000000000
+      internalID: -6318386748934332976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: radio_working_14
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 296
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6c91f1f0654cddd0800000000000000
+      internalID: -2460015013772813203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: radio_working_15
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 297
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81cfc6b441d7b0a20800000000000000
+      internalID: 3029652700455042072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: radio_working_16
+      rect:
+        serializedVersion: 2
+        x: 1713
+        y: 259
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e9c73c2348106090800000000000000
+      internalID: -8043402257699976727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: radio_working_17
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 237
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a09579b5f6a2b0540800000000000000
+      internalID: 4975116871127226634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: radio_working_18
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 199
+        width: 17
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d753e3781e2de360800000000000000
+      internalID: 7200462061793662933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: radio_working_19
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 195
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3261d98805feffb0800000000000000
+      internalID: -4611979551360064964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: radio_working_20
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 108
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dc5c10ecc9c5f440800000000000000
+      internalID: 4969099645643676880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: radio_working_21
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 81
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 678deb765c4575350800000000000000
+      internalID: 6005361834947696758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: radio_working_22
+      rect:
+        serializedVersion: 2
+        x: 1693
+        y: 77
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5093046d11efff040800000000000000
+      internalID: 4683741490051037445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      radio_working_0: -8604184097414083448
+      radio_working_1: 5472210700674624969
+      radio_working_10: -2740560486775007440
+      radio_working_11: 8881800871798997957
+      radio_working_12: -1104816861139013687
+      radio_working_13: -6318386748934332976
+      radio_working_14: -2460015013772813203
+      radio_working_15: 3029652700455042072
+      radio_working_16: -8043402257699976727
+      radio_working_17: 4975116871127226634
+      radio_working_18: 7200462061793662933
+      radio_working_19: -4611979551360064964
+      radio_working_2: -2855617167909319448
+      radio_working_20: 4969099645643676880
+      radio_working_21: 6005361834947696758
+      radio_working_22: 4683741490051037445
+      radio_working_3: -7199218689503113160
+      radio_working_4: -7282963733627031867
+      radio_working_5: -8393255417811758773
+      radio_working_6: 2467846384483939381
+      radio_working_7: -5768858746669138095
+      radio_working_8: 3818924562606323487
+      radio_working_9: -6802771592210239242
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
